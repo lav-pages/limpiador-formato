@@ -1,0 +1,38 @@
+  <!doctype html>
+  <html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Limpiador de Formato</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;600;700&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="hero">
+        <h1>Limpiador de Formato</h1>
+        <p class="lead">Pega contenido con formato HTML, CSS y obtén texto limpio.</p>
+      </header>
+
+      <section class="panel">
+        <div class="form-group">
+          <label class="label">Pega contenido aquí</label>
+          <textarea id="input-text" class="text-area" placeholder="Pega HTML, texto formateado, etc..."></textarea>
+        </div>
+
+        <button id="clean-btn" class="btn btn-primary">Limpiar</button>
+
+        <div class="form-group">
+          <label class="label">Texto limpio</label>
+          <textarea id="output-text" class="text-area" placeholder="Resultado aquí..." readonly></textarea>
+        </div>
+
+        <button id="copy-btn" class="btn btn-secondary">Copiar resultado</button>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+  </html>
